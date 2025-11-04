@@ -1,0 +1,32 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    # Make all services available for autowiring
+    FlavienMetivier\TransformAndLoadBundle\:
+        resource: '../src/'
+        exclude:
+            - '../src/TransformAndLoadBundle.php'
+            - '../src/Exception/'
+
+    # Transformer services
+    FlavienMetivier\TransformAndLoadBundle\Transformer\DataTransformerInterface:
+        alias: FlavienMetivier\TransformAndLoadBundle\Transformer\ChainTransformer
+
+    FlavienMetivier\TransformAndLoadBundle\Transformer\ChainTransformer:
+        arguments:
+            $transformers: !tagged_iterator transform_and_load.transformer
+
+    FlavienMetivier\TransformAndLoadBundle\Transformer\GenericTransformer:
+        tags: ['transform_and_load.transformer']
+
+    # Loader services
+    FlavienMetivier\TransformAndLoadBundle\Loader\DataLoaderInterface:
+        alias: FlavienMetivier\TransformAndLoadBundle\Loader\DoctrineLoader
+
+    FlavienMetivier\TransformAndLoadBundle\Loader\DoctrineLoader: ~
+
+    # Main service
+    FlavienMetivier\TransformAndLoadBundle\TransformAndLoadService:
+        public: true
