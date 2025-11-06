@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Tests\Loader;
+namespace QualityCode\TransformAndLoadBundle\Tests\Loader;
 
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\EntityRepository;
-use FlavienMetivier\TransformAndLoadBundle\Loader\DoctrineLoader;
+use QualityCode\TransformAndLoadBundle\Loader\DoctrineLoader;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccessor;
 

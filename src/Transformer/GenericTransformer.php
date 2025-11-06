@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Transformer;
+namespace QualityCode\TransformAndLoadBundle\Transformer;
 
 use Symfony\Component\PropertyAccess\PropertyAccessorInterface;
 

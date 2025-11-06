@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle;
+namespace QualityCode\TransformAndLoadBundle;
 
 use Symfony\Component\HttpKernel\Bundle\Bundle;
 
@@ -11,7 +11,7 @@ use Symfony\Component\HttpKernel\Bundle\Bundle;
  *
  * This bundle provides services to transform data and load it into Doctrine entities.
  */
-class TransformAndLoadBundle extends Bundle
+class QualityCodeTransformAndLoadBundle extends Bundle
 {
     public function getPath(): string
     {

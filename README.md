@@ -20,7 +20,7 @@ A modern Symfony bundle for transforming and loading data into Doctrine entities
 ## Installation
 
 ```bash
-composer require flavien-metivier/transform-and-load-bundle
+composer require qualitycode/transform-and-load-bundle
 ```
 
 If you're not using Symfony Flex, manually register the bundle in `config/bundles.php`:
@@ -28,7 +28,7 @@ If you're not using Symfony Flex, manually register the bundle in `config/bundle
 ```php
 return [
     // ...
-    FlavienMetivier\TransformAndLoadBundle\TransformAndLoadBundle::class => ['all' => true],
+    QualityCode\TransformAndLoadBundle\QualityCodeTransformAndLoadBundle::class => ['all' => true],
 ];
 ```
 
@@ -37,7 +37,7 @@ return [
 ### Basic Example
 
 ```php
-use FlavienMetivier\TransformAndLoadBundle\TransformAndLoadService;
+use QualityCode\TransformAndLoadBundle\TransformAndLoadService;
 
 class DataImportController
 {
@@ -113,7 +113,7 @@ $entity = $this->transformAndLoadService->transformAndLoad(
 ### Creating Custom Transformers
 
 ```php
-use FlavienMetivier\TransformAndLoadBundle\Transformer\DataTransformerInterface;
+use QualityCode\TransformAndLoadBundle\Transformer\DataTransformerInterface;
 
 #[AsTaggedItem('transform_and_load.transformer')]
 class UserTransformer implements DataTransformerInterface

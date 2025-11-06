@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Transformer;
+namespace QualityCode\TransformAndLoadBundle\Transformer;
 
-use FlavienMetivier\TransformAndLoadBundle\Exception\TransformerNotFoundException;
+use QualityCode\TransformAndLoadBundle\Exception\TransformerNotFoundException;
 
 /**
  * Chain transformer that delegates to specific transformers based on type

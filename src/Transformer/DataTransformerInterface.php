@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Transformer;
+namespace QualityCode\TransformAndLoadBundle\Transformer;
 
 /**
  * Interface for data transformers

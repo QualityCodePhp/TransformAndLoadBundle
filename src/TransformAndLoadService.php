@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle;
+namespace QualityCode\TransformAndLoadBundle;
 
-use FlavienMetivier\TransformAndLoadBundle\Loader\DataLoaderInterface;
-use FlavienMetivier\TransformAndLoadBundle\Transformer\DataTransformerInterface;
+use QualityCode\TransformAndLoadBundle\Loader\DataLoaderInterface;
+use QualityCode\TransformAndLoadBundle\Transformer\DataTransformerInterface;
 
 /**
  * Main service combining transformation and loading

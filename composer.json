@@ -1,11 +1,16 @@
 {
-    "name": "flavien-metivier/transform-and-load-bundle",
+    "name": "qualitycode/transform-and-load-bundle",
     "description": "Transform and load data into Doctrine entities with modern Symfony integration",
     "type": "symfony-bundle",
     "license": "MIT",
+    "keywords": ["import", "doctrine", "transform", "load"],
+    "homepage": "https://github.com/QualityCodePhp/TransformAndLoadBundle",
     "authors": [
         {
-            "name": "Flavien Metivier"
+            "name": "Flavien METIVIER",
+            "email": "flavien.metivier@quality-code.fr",
+            "homepage": "http://www.quality-code.fr",
+            "role": "Developer"
         }
     ],
     "require": {
@@ -25,12 +30,12 @@
     },
     "autoload": {
         "psr-4": {
-            "FlavienMetivier\\TransformAndLoadBundle\\": "src/"
+            "QualityCode\\TransformAndLoadBundle\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "FlavienMetivier\\TransformAndLoadBundle\\Tests\\": "tests/"
+            "QualityCode\\TransformAndLoadBundle\\Tests\\": "tests/"
         }
     },
     "minimum-stability": "stable",

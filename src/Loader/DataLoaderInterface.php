@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Loader;
+namespace QualityCode\TransformAndLoadBundle\Loader;
 
 /**
  * Interface for data loaders

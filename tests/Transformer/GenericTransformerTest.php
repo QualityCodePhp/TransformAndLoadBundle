@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace FlavienMetivier\TransformAndLoadBundle\Tests\Transformer;
+namespace QualityCode\TransformAndLoadBundle\Tests\Transformer;
 
-use FlavienMetivier\TransformAndLoadBundle\Transformer\GenericTransformer;
+use QualityCode\TransformAndLoadBundle\Transformer\GenericTransformer;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccessor;
 
